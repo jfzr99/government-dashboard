@@ -1,0 +1,18 @@
+﻿id_sektor,kode_lapangan_usaha,nama_sektor
+1,A,"Pertanian, Kehutanan, dan Perikanan"
+2,B,Pertambangan dan Penggalian
+3,C,Industri Pengolahan
+4,D,Pengadaan Listrik dan Gas
+5,E,"Pengadaan Air, Pengelolaan Sampah dan Limbah"
+6,F,Konstruksi
+7,G,Perdagangan Besar dan Eceran; Reparasi Kendaraan
+8,H,Transportasi dan Pergudangan
+9,I,Penyediaan Akomodasi dan Makan Minum
+10,J,Informasi dan Komunikasi
+11,K,Jasa Keuangan dan Asuransi
+12,L,Real Estat
+13,"M,N",Jasa Perusahaan
+14,O,"Administrasi Pemerintahan, Pertahanan, Jaminan Sosial"
+15,P,Jasa Pendidikan
+16,Q,Jasa Kesehatan dan Kegiatan Sosial
+17,"R,S,T,U",Jasa Lainnya

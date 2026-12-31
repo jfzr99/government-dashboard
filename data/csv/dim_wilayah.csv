@@ -1,0 +1,9 @@
+﻿id_wilayah,kode_bps,nama_wilayah,tingkat,luas_km2
+1,3100,DKI Jakarta,Provinsi,660.98
+2,3101,Kepulauan Seribu,Kabupaten,10.72
+3,3171,Jakarta Selatan,Kota,144.94
+4,3172,Jakarta Timur,Kota,185.54
+5,3173,Jakarta Pusat,Kota,47.57
+6,3174,Jakarta Barat,Kota,125.0
+7,3175,Jakarta Utara,Kota,147.21
+8,0000,Indonesia,Nasional,

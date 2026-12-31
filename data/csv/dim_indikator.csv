@@ -1,0 +1,41 @@
+﻿id_indikator,kode,nama_indikator,satuan,kategori,arah,sumber
+1,PDD,Jumlah penduduk,jiwa,Kependudukan,netral,Tabel 3.1.1
+2,TPT,Tingkat pengangguran terbuka (Agustus),persen,Ketenagakerjaan,rendah lebih baik,Tabel 3.2.16
+3,TPAK,Tingkat partisipasi angkatan kerja (Agustus),persen,Ketenagakerjaan,tinggi lebih baik,Tabel 3.2.16
+4,MSK_JML,Jumlah penduduk miskin (Maret),ribu jiwa,Kemiskinan,rendah lebih baik,"Tabel 4.6.1, 4.6.2"
+5,MSK_PCT,Persentase penduduk miskin (Maret),persen,Kemiskinan,rendah lebih baik,Tabel 4.6.2
+6,GK,Garis kemiskinan (Maret),rupiah/kapita/bulan,Kemiskinan,netral,Tabel 4.6.1
+7,P1,Indeks kedalaman kemiskinan (Maret),indeks,Kemiskinan,rendah lebih baik,Tabel 4.6.3
+8,P2,Indeks keparahan kemiskinan (Maret),indeks,Kemiskinan,rendah lebih baik,Tabel 4.6.3
+9,UHH,Umur harapan hidup saat lahir,tahun,IPM,tinggi lebih baik,Tabel 4.6.6
+10,HLS,Harapan lama sekolah,tahun,IPM,tinggi lebih baik,Tabel 4.6.6
+11,RLS,Rata-rata lama sekolah,tahun,IPM,tinggi lebih baik,Tabel 4.6.6
+12,PPK,Pengeluaran per kapita disesuaikan,ribu rupiah/tahun,IPM,tinggi lebih baik,Tabel 4.6.6
+13,IPM,Indeks Pembangunan Manusia,indeks,IPM,tinggi lebih baik,Tabel 4.6.6
+14,PDRB_ADHB,PDRB harga berlaku,miliar rupiah,Ekonomi,tinggi lebih baik,Tabel 13.2.1
+15,PDRB_ADHK,PDRB harga konstan 2010,miliar rupiah,Ekonomi,tinggi lebih baik,Tabel 13.2.2
+16,PDRB_G,Laju pertumbuhan ekonomi,persen,Ekonomi,tinggi lebih baik,Tabel 13.2.4
+17,PDRBK_ADHB,PDRB per kapita harga berlaku,ribu rupiah,Ekonomi,tinggi lebih baik,Tabel 13.2.5
+18,PDRBK_ADHK,PDRB per kapita harga konstan 2010,ribu rupiah,Ekonomi,tinggi lebih baik,Tabel 13.2.6
+19,SEK_SD,Jumlah sekolah SD,sekolah,Pendidikan,netral,Tabel 4.1.3
+20,GURU_SD,Jumlah kepala sekolah dan pendidik SD,orang,Pendidikan,netral,Tabel 4.1.3
+21,MURID_SD,Jumlah peserta didik SD,orang,Pendidikan,netral,Tabel 4.1.3
+22,SEK_SMP,Jumlah sekolah SMP,sekolah,Pendidikan,netral,Tabel 4.1.5
+23,GURU_SMP,Jumlah kepala sekolah dan pendidik SMP,orang,Pendidikan,netral,Tabel 4.1.5
+24,MURID_SMP,Jumlah peserta didik SMP,orang,Pendidikan,netral,Tabel 4.1.5
+25,SEK_SMA,Jumlah sekolah SMA,sekolah,Pendidikan,netral,Tabel 4.1.7
+26,GURU_SMA,Jumlah kepala sekolah dan pendidik SMA,orang,Pendidikan,netral,Tabel 4.1.7
+27,MURID_SMA,Jumlah peserta didik SMA,orang,Pendidikan,netral,Tabel 4.1.7
+28,SEK_SMK,Jumlah sekolah SMK,sekolah,Pendidikan,netral,Tabel 4.1.8
+29,GURU_SMK,Jumlah kepala sekolah dan pendidik SMK,orang,Pendidikan,netral,Tabel 4.1.8
+30,MURID_SMK,Jumlah peserta didik SMK,orang,Pendidikan,netral,Tabel 4.1.8
+31,APS_7_12,Angka partisipasi sekolah usia 7–12,persen,Pendidikan,tinggi lebih baik,Tabel 4.1.12
+32,APS_13_15,Angka partisipasi sekolah usia 13–15,persen,Pendidikan,tinggi lebih baik,Tabel 4.1.12
+33,APS_16_18,Angka partisipasi sekolah usia 16–18,persen,Pendidikan,tinggi lebih baik,Tabel 4.1.12
+34,APS_19_24,Angka partisipasi sekolah usia 19–24,persen,Pendidikan,tinggi lebih baik,Tabel 4.1.12
+35,RS,Jumlah rumah sakit,unit,Kesehatan,netral,"Tabel 4.2.21, 4.2.22"
+36,TT,Jumlah tempat tidur rumah sakit,tempat tidur,Kesehatan,tinggi lebih baik,"Tabel 4.2.21, 4.2.22"
+37,PKM,Jumlah puskesmas (kecamatan dan kelurahan),unit,Kesehatan,netral,Tabel 4.2.21
+38,KELUHAN,Penduduk dengan keluhan kesehatan sebulan terakhir,persen,Kesehatan,rendah lebih baik,Tabel 4.2.5
+39,BEROBAT,Penduduk dengan keluhan yang berobat jalan,persen,Kesehatan,netral,Tabel 4.2.8
+40,TANPA_JAMKES,Penduduk tanpa jaminan kesehatan,persen,Kesehatan,rendah lebih baik,Tabel 4.2.11
